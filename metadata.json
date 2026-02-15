@@ -1,0 +1,8 @@
+{
+  "name": "CaseCapture",
+  "description": "An AI-powered personal injury revenue protection and case triage application for law firms, featuring missed-call recovery and multimodal document analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

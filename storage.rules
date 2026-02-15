@@ -1,0 +1,11 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /leads/{leadId}/{allPaths=**} {
+      // Allow public creation of attachments during intake
+      allow create: if true;
+      // Allow attorneys to read and delete attachments
+      allow read, delete: if request.auth != null;
+    }
+  }
+}
